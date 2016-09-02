@@ -1,4 +1,6 @@
-# Braghim Sistemas Framework
+# SuitUp PHP Framework
+**Legendary web applications**
+
 Nota: Está tudo em português, pois ainda não implementamos a tradução do sistema, quem sabe um dia...
 
 ## Documentação

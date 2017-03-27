@@ -11,7 +11,7 @@ still don't update the documentation (even in portuguese). So, we have for now a
 * [[Install|1. Install]]
 
 ## Português (BR)
-Nós fizemos algumas atualizações das quais a documentação aqui ainda não foi atualizada, sentimos realmente muito por isso e estamos trabalhando para atualizar tudo o mais rápido possível. Obrigado pela compreensão.
+Nós fizemos algumas atualizações de código-fonte (features) das quais a documentação aqui ainda não foi atualizada, sentimos realmente muito por isso e estamos trabalhando para atualizar tudo o mais rápido possível. Obrigado pela compreensão.
 
 ### Sumário
 * [[Instalação|1. Instalação]]

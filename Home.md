@@ -2,6 +2,11 @@
 **Legendary web applications**
 
 ## English
+\* Before anything, I'm sure that you understand our native language is portuguese, maybe there's some mistakes because of translation from portuguese. If you detected anything out of place, please tell us as soon as possible, so we can fix it and everybody can sleep well again. =)
+
+\*\* We are working on the translation of this documents. At the same time we are so sorry for increased some features and
+still don't update the documentation (even in portuguese). So, we have for now a lot of work to do around here updating everything. Feel free to get in touch with us if it is necessary.
+
 ### Summary
 * [[Install|1. Install]]
 

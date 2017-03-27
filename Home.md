@@ -2,7 +2,7 @@
 **Legendary web applications**
 
 ## English
-### Sumary
+### Summary
 * [[Install|1. Install]]
 
 ## Português (BR)

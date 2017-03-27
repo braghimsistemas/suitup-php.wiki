@@ -3,7 +3,7 @@
 
 ## English
 ### Sumary
-* [[Install|1. Instalação]]
+* [[Install|1. Install]]
 
 ## Português (BR)
 

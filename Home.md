@@ -2,6 +2,8 @@
 **Legendary web applications**
 
 ## English
+### Sumary
+* [[Install|1. Instalação]]
 
 ## Português (BR)
 

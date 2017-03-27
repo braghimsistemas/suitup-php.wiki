@@ -10,6 +10,7 @@ still don't update the documentation (even in portuguese). So, we have for now a
 ### Summary
 * [[Install|1. Install]]
 
+---
 ## Português (BR)
 Nós fizemos algumas atualizações de código-fonte (features) das quais a documentação aqui ainda não foi atualizada, sentimos realmente muito por isso e estamos trabalhando para atualizar tudo o mais rápido possível. Obrigado pela compreensão.
 

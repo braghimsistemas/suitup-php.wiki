@@ -1,7 +1,7 @@
 [[Home]]  
 [[1. Instalação]] ([[Install|1. Install]])  
 [[1.1 Constantes padrão]] ([[Default Constants|1.1 Default Constants]])  
-[[2. Controladores e Views]]  
+[[2. Controllers and Views]]  
 [[2.1 MvcAbstractController]]  
 [[2.2 ErrorController]]  
 [[2.3 Paginação]]  

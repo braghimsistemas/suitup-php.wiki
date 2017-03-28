@@ -8,7 +8,8 @@
 still don't update the documentation (even in portuguese). So, we have for now a lot of work to do around here updating everything. Feel free to get in touch with us if it is necessary.
 
 ### Summary
-* [[Install|1. Install]]
+* [[1. Install]]
+  * [[1.1 Default Constants]]
 
 ---
 ## Português (BR)
@@ -17,7 +18,7 @@ Nós fizemos algumas atualizações de código-fonte (features) das quais a docu
 ### Sumário
 * [[Instalação|1. Instalação]]
   * [[Constantes padrão do sistema|1.1 Constantes padrão]]
-* [[Controladores e Views|2. Controladores e Views]]
+* [[Controladores e Views|2. Controllers & Views]]
   * [[Métodos Padrão|2.1 MvcAbstractController]]
   * [[Controlador de Erros|2.2 ErrorController]]
   * [[Paginação de resultados|2.3 Paginação]]

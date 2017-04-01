@@ -1,5 +1,6 @@
 # English
 - [[Home]]  
+- [[Hello World! - Tutorial]]
 - [[1. Install]]  
   - [[1.1 Default Constants]]  
 - [[2. Controllers and Views]]  
@@ -15,6 +16,7 @@
 
 # Português
 - [[Home]]  
+- [[Olá Mundo! - Tutorial]]  
 - [[1. Instalação]]  
   - [[1.1 Constantes padrão]]  
 - [[2. Controllers e Views]]  

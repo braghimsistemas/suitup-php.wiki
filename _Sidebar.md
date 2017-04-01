@@ -2,7 +2,7 @@
 - [[Home]]  
 - [[Hello World! - Tutorial]]
 
-### Documentation
+#### Complete Documentation
 - [[1. Install]]  
   - [[1.1 Default Constants]]  
 - [[2. Controllers and Views]]  
@@ -22,7 +22,7 @@
 - [[Home]]  
 - [[Olá Mundo! - Tutorial]]  
 
-### Documentação
+#### Documentação Completa
 - [[1. Instalação]]  
   - [[1.1 Constantes padrão]]  
 - [[2. Controllers e Views]]  

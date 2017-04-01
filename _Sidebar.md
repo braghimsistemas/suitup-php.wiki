@@ -1,7 +1,6 @@
 # English
 - [[Home]]  
 - [[Hello World! - Tutorial]]
----
 
 ### Documentation
 - [[1. Install]]  
@@ -22,7 +21,6 @@
 # Português
 - [[Home]]  
 - [[Olá Mundo! - Tutorial]]  
----
 
 ### Documentação
 - [[1. Instalação]]  

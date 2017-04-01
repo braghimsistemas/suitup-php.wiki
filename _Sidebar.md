@@ -1,8 +1,24 @@
+# English
 - [[Home]]  
-- [[1. Instalação]] ([[Install|1. Install]])  
-  - [[1.1 Constantes padrão]] ([[Default Constants|1.1 Default Constants]])  
-- [[2. Controllers & Views]] ([[English|2. Controllers & Views (english)]])  
-  - [[2.1 MvcAbstractController]]  
+- [[1. Install]]  
+  - [[1.1 Default Constants]]  
+- [[2. Controllers and Views]]  
+  - [[2.1 MvcAbstractController en]]  
+  - [[2.2 ErrorController en]]  
+  - [[2.3 Pagination]]  
+  - [[2.4 Debug en]]  
+- [[3. Layouts en]]  
+- [[4. Forms]]  
+- [[5. Database]]  
+  - [[5.1 database.config.php en]]  
+- [[6. Rotes]]  
+
+# Português
+- [[Home]]  
+- [[1. Instalação]]  
+  - [[1.1 Constantes padrão]]  
+- [[2. Controllers e Views]]  
+  - [[2.1 MvcAbstractController]]    
   - [[2.2 ErrorController]]  
   - [[2.3 Paginação]]  
   - [[2.4 Debug]]  

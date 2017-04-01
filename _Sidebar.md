@@ -1,6 +1,9 @@
 # English
 - [[Home]]  
 - [[Hello World! - Tutorial]]
+---
+
+### Documentation
 - [[1. Install]]  
   - [[1.1 Default Constants]]  
 - [[2. Controllers and Views]]  
@@ -14,9 +17,14 @@
   - [[5.1 database.config.php (en)]]  
 - [[6. Rotes]]  
 
+---
+
 # Português
 - [[Home]]  
 - [[Olá Mundo! - Tutorial]]  
+---
+
+### Documentação
 - [[1. Instalação]]  
   - [[1.1 Constantes padrão]]  
 - [[2. Controllers e Views]]  

@@ -14,7 +14,7 @@
 - [[4. Forms]]  
 - [[5. Database]]  
   - [[5.1 database.config.php (en)]]  
-- [[6. Rotes]]  
+- [[6. Routes]]  
 
 ---
 

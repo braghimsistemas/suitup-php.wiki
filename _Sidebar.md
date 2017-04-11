@@ -14,6 +14,7 @@
 - [[4. Forms]]  
 - [[5. Database]]  
   - [[5.1 database.config.php (en)]]  
+  - [[5.2 SQL Monitoring]]  
 - [[6. Routes]]  
 
 ---
@@ -34,4 +35,5 @@
 - [[4. Formulários]]  
 - [[5. Banco de dados]]  
   - [[5.1 database.config.php]]  
+  - [[5.2 Monitoramento de SQL]]  
 - [[6. Rotas]]  

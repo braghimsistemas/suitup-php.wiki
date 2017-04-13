@@ -37,7 +37,7 @@
   - [[2.4 Debug]]  
 - [[3. Layouts]]  
 - [[4. Formulários]]  
-  - [[4.1 Validações e Filtros]]
+  - [[4.1 Validações]]
   - [[4.2 Filtros]]
   - [[4.3 Validação Personalizada]]
   - [[4.4 Filtro Personalizado]]

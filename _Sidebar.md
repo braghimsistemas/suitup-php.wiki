@@ -20,6 +20,7 @@
   - [[5.1 database.config.php (en)]]  
   - [[5.2 SQL Monitoring]]  
 - [[6. Routes]]  
+- [[7. Functions]]
 
 ---
 
@@ -45,3 +46,4 @@
   - [[5.1 database.config.php]]  
   - [[5.2 Monitoramento de SQL]]  
 - [[6. Rotas]]  
+- [[7. Funções]]

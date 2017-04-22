@@ -8,7 +8,7 @@ Well, the learning curve of _SuitUp PHP Framework_ is really short. Even seeming
 | --- | --- |
 | [[Português|1. Instalação]] | [[English*|1. Install]] |
 
-> * Translation in progress.
+> \* Translation in progress.
 
 ### Doubts?
 Feel free to get in touch with us if necessary.  

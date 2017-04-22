@@ -1,7 +1,5 @@
 # English
 - [[Home]]  
-- [[Hello World! - Tutorial]]
-
 #### Complete Documentation
 - [[1. Install]]  
   - [[1.1 Default Constants]]  
@@ -26,8 +24,6 @@
 
 # Português
 - [[Home]]  
-- [[Olá Mundo! - Tutorial]]  
-
 #### Documentação Completa
 - [[1. Instalação]]  
   - [[1.1 Constantes padrão]]  

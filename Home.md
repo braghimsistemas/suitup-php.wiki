@@ -4,9 +4,9 @@
 
 Well, the learning curve of _SuitUp PHP Framework_ is really short. Even seeming that have few documentation, believe, here you can get everything you need to make your project quickly. You can do every kind of project with _SuitUp_, but for now please, read full of this documents.
 
-|     |     |
-| --- | --- |
-| [[Português|1. Instalação]] | [[English*|1. Install]] |
+| Português | English* |
+| :---: | :---: |
+| [[1. Instalação]] | [[1. Install]] |
 
 > \* Translation in progress.
 
